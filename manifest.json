@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Percent Calc-X",
+  "version": "1.0",
+  "description": "A premium, persistent percentage calculator that stays on your screen.",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "icon128.png"
+  },
+  "permissions": ["storage"],
+  "icons": {
+    "128": "icon128.png"
+  }
+}

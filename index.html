@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Percent Calc-X</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+
+    <main class="container">
+        <div id="calculator" class="calculator-card">
+            <header>
+                <div class="header-top">
+                    <h1>Calc-X</h1>
+                    <button class="mode-toggle" id="modeToggle">
+                        <span id="modeLabel">Classic Mode</span>
+                    </button>
+                </div>
+                <p class="subtitle" id="toolSubtitle">Smart Universal Tool</p>
+            </header>
+            
+            <!-- Universal Calculator Mode -->
+            <div id="universalMode">
+                <div class="display-section">
+                    <div class="previous-operand" id="previousOperand"></div>
+                    <div class="current-operand" id="currentOperand">0</div>
+                </div>
+
+                <div class="button-grid">
+                    <button class="btn col-2 action-btn" data-all-clear>AC</button>
+                    <button class="btn action-btn" data-delete>DEL</button>
+                    <button class="btn operator" data-operation="/">÷</button>
+                    
+                    <button class="btn" data-number>7</button>
+                    <button class="btn" data-number>8</button>
+                    <button class="btn" data-number>9</button>
+                    <button class="btn operator" data-operation="*">×</button>
+                    
+                    <button class="btn" data-number>4</button>
+                    <button class="btn" data-number>5</button>
+                    <button class="btn" data-number>6</button>
+                    <button class="btn operator" data-operation="-">−</button>
+                    
+                    <button class="btn" data-number>1</button>
+                    <button class="btn" data-number>2</button>
+                    <button class="btn" data-number>3</button>
+                    <button class="btn operator" data-operation="+">+</button>
+                    
+                    <button class="btn" data-number>.</button>
+                    <button class="btn" data-number>0</button>
+                    <button class="btn operator" data-operation="%">%</button>
+                    <button class="btn equals-btn" data-equals>=</button>
+                </div>
+
+                <div id="processingPanel" class="processing-panel hidden">
+                    <p>Process Result:</p>
+                    <div class="processing-buttons">
+                        <button id="addResultBtn" class="proc-btn">+ Add</button>
+                        <button id="subResultBtn" class="proc-btn">- Sub</button>
+                        <button id="useResultBtn" class="proc-btn">Use</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Classic Percentage Mode -->
+            <div id="classicMode" class="hidden">
+                <div class="input-section">
+                    <div class="input-group">
+                        <label for="amount">Number</label>
+                        <div class="input-wrapper">
+                            <input type="number" id="amount" placeholder="0.00" step="any">
+                            <span class="unit">#</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="percent">Percentage</label>
+                        <div class="input-wrapper">
+                            <input type="number" id="percent" placeholder="10" step="any">
+                            <span class="unit">%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-container">
+                    <span class="result-label">Calculated Value</span>
+                    <div id="classicResult">0.00</div>
+                </div>
+            </div>
+
+            <button class="exit-btn" id="exitBtn">
+                <span class="btn-text">Exit Calculator</span>
+            </button>
+        </div>
+    </main>
+
+    <div id="restartOverlay" class="restart-overlay">
+        <div class="overlay-content">
+            <h2>Calculator Closed</h2>
+            <p>Click below to restart the tool</p>
+            <button onclick="location.reload()" class="restart-btn">Restart</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
